@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+.pnp
+.pnp.js
+.vercel
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Data (Optional: keeping the script to generate data, but ignoring the generated files)
+# data/*.csv
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

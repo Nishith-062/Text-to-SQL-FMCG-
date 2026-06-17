@@ -1,0 +1,21 @@
+product_id,product_name,category,price
+PROD001,Water Product 1,Water,1.1
+PROD002,Energy Product 2,Energy,1.98
+PROD003,Carbonated Product 3,Carbonated,3.95
+PROD004,Snacks Product 4,Snacks,1.35
+PROD005,Juice Product 5,Juice,1.13
+PROD006,Water Product 6,Water,1.87
+PROD007,Snacks Product 7,Snacks,3.41
+PROD008,Snacks Product 8,Snacks,1.8
+PROD009,Snacks Product 9,Snacks,2.68
+PROD010,Juice Product 10,Juice,3.36
+PROD011,Water Product 11,Water,4.04
+PROD012,Carbonated Product 12,Carbonated,3.79
+PROD013,Energy Product 13,Energy,2.11
+PROD014,Carbonated Product 14,Carbonated,4.83
+PROD015,Energy Product 15,Energy,1.41
+PROD016,Juice Product 16,Juice,1.39
+PROD017,Energy Product 17,Energy,3.41
+PROD018,Water Product 18,Water,3.92
+PROD019,Snacks Product 19,Snacks,1.5
+PROD020,Juice Product 20,Juice,1.32
